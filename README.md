@@ -1,2 +1,3 @@
-# driverhythm.github.io
-Site de DriveRhythm, l'appli des routiers
+# DriveRhythm
+
+Site de DriveRhythm, l’appli des routiers : https://driverhythm.github.io
